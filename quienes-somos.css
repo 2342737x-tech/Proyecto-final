@@ -1,0 +1,161 @@
+/* Distribución de la presentación y la historia en dos columnas. */
+.nosotros-grid {
+    display: grid; /* Organiza los elementos en una cuadrícula. */
+    grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); /* Crea dos columnas, la segunda más ancha. */
+    gap: 22px; /* Separa las dos columnas por 22 píxeles. */
+    align-items: stretch; /* Hace que ambas tarjetas tengan la misma altura. */
+}
+
+/* Da formato a la tarjeta verde de presentación: */
+.tarjeta-verde {
+    background: var(--verde); /* Aplica el color verde definido en las variables CSS. */
+    color: white; /* Establece el texto en color blanco. */
+    border-radius: 20px; /* Redondea las esquinas de la tarjeta. */
+    padding: 30px; /* Agrega 30 píxeles de espacio interior. */
+}
+
+/* Ajusta el tamaño del título dentro de la tarjeta verde */
+.tarjeta-verde h2 {
+    font-size: 29px; /* Define el tamaño del título de la tarjeta verde. */
+    margin: 12px 0; /* Agrega 12 píxeles de margen arriba y abajo. */
+}
+
+.huella-grande {
+    font-size: 42px; /* Aumenta el tamaño del icono de la huella. */
+}
+
+/* Da formato a la imagen */
+.foto-nosotros {
+    width: 100%; /* Hace que la imagen ocupe todo el ancho disponible. */
+    border-radius: 14px; /* Redondea las esquinas de la imagen. */
+    margin-top: 16px; /* Separa la imagen 16 píxeles del elemento superior. */
+    display: block; /* Hace que la imagen se comporte como un bloque. */
+    object-fit: cover; /* Ajusta la imagen para cubrir el espacio sin deformarse. */
+    max-height: 210px; /* Limita la altura máxima de la imagen a 210 píxeles. */
+}
+
+/* Da formato a la tarjeta blanca que contiene la historia,
+   la misión y la visión de la empresa. */
+.tarjeta-blanca {
+    background: white; /* Establece el fondo de la tarjeta en color blanco. */
+    border-radius: 20px; /* Redondea las esquinas de la tarjeta. */
+    padding: 30px; /* Agrega espacio entre el contenido y los bordes. */
+}
+
+.tarjeta-blanca > h2 {
+    margin: 0 0 16px; /* Quita los márgenes superior y laterales y deja 16 píxeles abajo. */
+    font-size: 24px; /* Define el tamaño del título de la tarjeta blanca. */
+}
+
+.tarjeta-blanca > p {
+    margin: 0 0 14px; /* Quita los márgenes superior y laterales y deja 14 píxeles abajo. */
+    color: #50645d; /* Aplica un tono verde grisáceo al texto de los párrafos. */
+}
+
+/* Apartados de misión y visión dentro de la tarjeta blanca. */
+.mision-vision {
+    display: grid; /* Organiza misión y visión mediante CSS Grid. */
+    grid-template-columns: 1fr 1fr; /* Divide el espacio en dos columnas iguales. */
+    gap: 15px; /* Separa ambas tarjetas por 15 píxeles. */
+    margin-top: 22px; /* Deja 22 píxeles de espacio sobre esta sección. */
+}
+
+/* Da formato a cada recuadro de misión y visión */
+.bloque-info {
+    background: var(--crema); /* Aplica el color crema definido en las variables CSS. */
+    border-left: 4px solid var(--naranja); /* Agrega un borde naranja de 4 píxeles a la izquierda. */
+    border-radius: 10px; /* Redondea las esquinas del recuadro. */
+    padding: 16px; /* Agrega espacio interior alrededor del contenido. */
+}
+
+.icono-info {
+    font-size: 24px; /* Define el tamaño de los iconos de misión y visión. */
+}
+
+.bloque-info h3 {
+    color: var(--verde); /* Aplica el color verde a los títulos. */
+    font-size: 17px; /* Define el tamaño de los títulos de misión y visión. */
+    margin: 6px 0; /* Agrega 6 píxeles de margen arriba y abajo. */
+}
+
+.bloque-info p {
+    margin: 0; /* Elimina el margen exterior del párrafo. */
+    font-size: 14px; /* Define el tamaño del texto descriptivo. */
+    color: #50645d; /* Aplica un tono verde grisáceo al texto. */
+}
+
+/* Sección de valores en cuatro tarjetas. */
+.valores-seccion {
+    margin-top: 38px; /* Separa la sección de valores 38 píxeles de la anterior. */
+}
+
+.intro-valores {
+    margin-bottom: 20px; /* Deja 20 píxeles debajo del encabezado de valores. */
+}
+
+.intro-valores h2 {
+    margin: 6px 0; /* Agrega 6 píxeles de margen arriba y abajo del título. */
+    font-size: 28px; /* Define el tamaño del título de la sección. */
+}
+
+.intro-valores p {
+    margin: 0; /* Elimina el margen exterior del párrafo. */
+    color: #50645d; /* Aplica un tono verde grisáceo al texto introductorio. */
+}
+
+.lista-valores {
+    display: grid; /* Organiza las tarjetas de valores con CSS Grid. */
+    grid-template-columns: repeat(4, 1fr); /* Crea cuatro columnas del mismo ancho. */
+    gap: 16px; /* Separa las tarjetas por 16 píxeles. */
+}
+
+.valor {
+    background: white; /* Establece el fondo de cada tarjeta en blanco. */
+    border-radius: 16px; /* Redondea las esquinas de las tarjetas. */
+    padding: 22px 16px; /* Agrega 22 píxeles arriba y abajo y 16 a los lados. */
+    text-align: center; /* Centra el texto y los iconos dentro de la tarjeta. */
+    transition: transform .2s; /* Suaviza la animación del efecto hover. */
+}
+
+.valor:hover {
+    transform: translateY(-4px); /* Eleva la tarjeta 4 píxeles al pasar el cursor. */
+}
+
+.valor span {
+    color: var(--verde); /* Aplica el color verde a los iconos de los valores. */
+    font-size: 28px; /* Define el tamaño de los iconos. */
+}
+
+.valor h3 {
+    margin: 8px 0 6px; /* Agrega 8 píxeles arriba y 6 abajo del título. */
+    font-size: 17px; /* Define el tamaño del título de cada valor. */
+}
+
+.valor p {
+    margin: 0; /* Elimina el margen exterior del texto descriptivo. */
+    font-size: 14px; /* Define el tamaño del texto de cada tarjeta. */
+    color: #50645d; /* Aplica un tono verde grisáceo a las descripciones. */
+}
+
+/* Adaptación a pantallas pequeñas. */
+@media (max-width: 780px) {
+    .nosotros-grid {
+        grid-template-columns: 1fr; /* Coloca las tarjetas principales en una sola columna. */
+    }
+
+    .lista-valores {
+        grid-template-columns: repeat(2, 1fr); /* Muestra los valores en dos columnas. */
+    }
+}
+
+@media (max-width: 500px) {
+    .mision-vision,
+    .lista-valores {
+        grid-template-columns: 1fr; /* Muestra misión, visión y valores en una sola columna. */
+    }
+
+    .tarjeta-verde,
+    .tarjeta-blanca {
+        padding: 22px; /* Reduce el espacio interior de las tarjetas en celulares. */
+    }
+}

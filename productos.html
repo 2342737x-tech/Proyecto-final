@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos y hojas de estilo externas -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | Petora</title>
+  <link rel="stylesheet" href="css/petora.css">
+  <link rel="stylesheet" href="css/productos.css">
+</head>
+<body>
+<!-- Encabezado y menú compartidos por las cuatro páginas -->
+<header class="encabezado">
+  <a class="marca" href="index.html"><span class="huella" aria-hidden="true">🐾</span> petora<span>.</span></a>
+  <nav aria-label="Menú principal"><ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="quienes-somos.html">Quiénes somos</a></li>
+    <li><a href="productos.html" aria-current="page">Productos</a></li>
+    <li><a href="contacto.html" >Contáctanos</a></li>
+  </ul></nav>
+</header>
+<main class="contenedor">
+  <!-- Presentación del catálogo -->
+  <section class="intro"><span class="etiqueta">CATÁLOGO PETORA</span><h1>Todo para sus pequeñas aventuras.</h1><p>Accesorios pensados para cuidar, consentir y acompañar a tus mascotas.</p></section>
+  <!-- Tabla sin bordes: seis productos, descripción, precio y dos imágenes -->
+  <div class="tabla-contenedor">
+    <table class="catalogo">
+      <thead><tr><th scope="col">Imagen</th><th scope="col">Producto y descripción</th><th scope="col">Precio</th></tr></thead>
+      <tbody>
+      <tr>
+        <td><div class="foto" tabindex="0" aria-label="Collar ajustable, enfoca o pasa el cursor para ver otra variante">
+          <img class="original" src="imagenes/collar-1.svg" alt="Ilustración de collar ajustable">
+          <img class="sustituta" src="imagenes/collar-2.svg" alt="Variante verde de collar ajustable">
+        </div></td>
+        <td><h2>Collar ajustable</h2><p>Collar de nylon con broche de seguridad y ajuste cómodo para perros.</p></td>
+        <td><strong class="precio">$149 MXN</strong><a class="pedir" href="contacto.html?producto=collar">Solicitar</a></td>
+      </tr>
+      <tr>
+        <td><div class="foto" tabindex="0" aria-label="Cama acolchada, enfoca o pasa el cursor para ver otra variante">
+          <img class="original" src="imagenes/cama-1.svg" alt="Ilustración de cama acolchada">
+          <img class="sustituta" src="imagenes/cama-2.svg" alt="Variante verde de cama acolchada">
+        </div></td>
+        <td><h2>Cama acolchada</h2><p>Cama suave con borde elevado para el descanso de perros y gatos.</p></td>
+        <td><strong class="precio">$399 MXN</strong><a class="pedir" href="contacto.html?producto=cama">Solicitar</a></td>
+      </tr>
+      <tr>
+        <td><div class="foto" tabindex="0" aria-label="Rascador para gatos, enfoca o pasa el cursor para ver otra variante">
+          <img class="original" src="imagenes/rascador-1.svg" alt="Ilustración de rascador para gatos">
+          <img class="sustituta" src="imagenes/rascador-2.svg" alt="Variante verde de rascador para gatos">
+        </div></td>
+        <td><h2>Rascador para gatos</h2><p>Poste con cuerda de sisal y base estable para el juego diario.</p></td>
+        <td><strong class="precio">$329 MXN</strong><a class="pedir" href="contacto.html?producto=rascador">Solicitar</a></td>
+      </tr>
+      <tr>
+        <td><div class="foto" tabindex="0" aria-label="Bebedero portátil, enfoca o pasa el cursor para ver otra variante">
+          <img class="original" src="imagenes/bebedero-1.svg" alt="Ilustración de bebedero portátil">
+          <img class="sustituta" src="imagenes/bebedero-2.svg" alt="Variante verde de bebedero portátil">
+        </div></td>
+        <td><h2>Bebedero portátil</h2><p>Botella con recipiente integrado para hidratar a tu mascota durante los paseos.</p></td>
+        <td><strong class="precio">$219 MXN</strong><a class="pedir" href="contacto.html?producto=bebedero">Solicitar</a></td>
+      </tr>
+      <tr>
+        <td><div class="foto" tabindex="0" aria-label="Juguete para aves, enfoca o pasa el cursor para ver otra variante">
+          <img class="original" src="imagenes/juguete-1.svg" alt="Ilustración de juguete para aves">
+          <img class="sustituta" src="imagenes/juguete-2.svg" alt="Variante verde de juguete para aves">
+        </div></td>
+        <td><h2>Juguete para aves</h2><p>Colgante de madera con aros de colores para estimular el juego.</p></td>
+        <td><strong class="precio">$129 MXN</strong><a class="pedir" href="contacto.html?producto=juguete">Solicitar</a></td>
+      </tr>
+      <tr>
+        <td><div class="foto" tabindex="0" aria-label="Refugio para pequeños animales, enfoca o pasa el cursor para ver otra variante">
+          <img class="original" src="imagenes/refugio-1.svg" alt="Ilustración de refugio para pequeños animales">
+          <img class="sustituta" src="imagenes/refugio-2.svg" alt="Variante verde de refugio para pequeños animales">
+        </div></td>
+        <td><h2>Refugio para pequeños animales</h2><p>Casita de madera con entrada amplia para hámsteres y otros pequeños roedores.</p></td>
+        <td><strong class="precio">$249 MXN</strong><a class="pedir" href="contacto.html?producto=refugio">Solicitar</a></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="nota">Pasa el cursor sobre cada imagen para ver otra variante. Precios ilustrativos en pesos mexicanos.</p>
+</main>
+<footer class="pie">
+  <strong>Petora</strong> · Pequeños accesorios, grandes huellas.
+  <p>Desarrolladores: Luis Jorge Parente Viveros · Sharon Amayrani Mejia Aguirre · Luis Enrique Melgarejo Herrera  · Karevik David Vargas Izquierdo </p>
+  <small>Proyecto escolar de Diseño Gráfico.</small>
+</footer>
+</body>
+</html>

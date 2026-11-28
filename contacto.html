@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Metadatos y hojas de estilo externas -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos | Petora</title>
+  <link rel="stylesheet" href="css/petora.css">
+  <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+<!-- Encabezado y menú compartidos por las cuatro páginas -->
+<header class="encabezado">
+  <a class="marca" href="index.html"><span class="huella" aria-hidden="true">🐾</span> petora<span>.</span></a>
+  <nav aria-label="Menú principal"><ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="quienes-somos.html">Quiénes somos</a></li>
+    <li><a href="productos.html" >Productos</a></li>
+    <li><a href="contacto.html" aria-current="page">Contáctanos</a></li>
+  </ul></nav>
+</header>
+<main class="contenedor">
+  <!-- Presentación del formulario -->
+  <section class="intro"><span class="etiqueta">ESTAMOS PARA TI</span><h1>Contáctanos.</h1><p>Cuéntanos qué necesita tu mascota y prepara tu solicitud.</p></section>
+  <section class="contacto-grid">
+    <aside class="ayuda"><span aria-hidden="true" class="huella-grande">🐾</span><h2>¡Hagamos felices a tus mascotas!</h2><p>Selecciona un accesorio, la cantidad y tu forma de pago preferida.</p><p>Este formulario es una demostración escolar. No realiza cobros ni envía datos a un servidor.</p><a href="productos.html">Ver catálogo →</a></aside>
+    <!-- Formulario con todos los campos solicitados por el proyecto -->
+    <form id="solicitud" class="formulario" method="post">
+      <h2>Solicitud de producto</h2>
+      <label for="nombre">Nombre del cliente</label>
+      <input id="nombre" name="nombre" type="text" placeholder="Nombre completo" autocomplete="name" required>
+      <div class="campos-dobles">
+        <div><label for="celular">Celular</label><input id="celular" name="celular" type="tel" autocomplete="tel" placeholder="10 dígitos" pattern="[0-9]{10}" title="Escribe 10 dígitos sin espacios" required></div>
+        <div><label for="mail">Mail</label><input id="mail" name="mail" type="email" autocomplete="email" placeholder="correo@ejemplo.com" required></div>
+      </div>
+      <div class="campos-dobles">
+        <div><label for="producto">Tipo de producto</label><select id="producto" name="producto" required><option value="">Selecciona un producto</option>
+          <option value="collar">Collar ajustable</option>
+          <option value="cama">Cama acolchada</option>
+          <option value="rascador">Rascador para gatos</option>
+          <option value="bebedero">Bebedero portátil</option>
+          <option value="juguete">Juguete para aves</option>
+          <option value="refugio">Refugio para pequeños animales</option>
+        </select></div>
+        <div><label for="cantidad">Cantidad</label><input id="cantidad" name="cantidad" type="number" min="1" step="1" value="1" required></div>
+      </div>
+      <!-- Grupo de opciones para la forma de pago -->
+      <fieldset><legend>Forma de pago</legend><div class="opciones">
+        <label><input type="radio" name="pago" value="tarjeta" required> Tarjeta</label>
+        <label><input type="radio" name="pago" value="deposito"> Depósito</label>
+        <label><input type="radio" name="pago" value="oxxo"> Pago en OXXO</label>
+      </div></fieldset>
+      <!-- Los botones de envío y borrado tienen colores diferentes -->
+      <div class="botones"><button type="submit" class="enviar">Enviar solicitud</button><button type="reset" class="borrar">Borrar formulario</button></div>
+      <p id="mensaje" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+<script>
+  // Selecciona automáticamente el producto al venir del catálogo.
+  const producto = new URLSearchParams(window.location.search).get('producto');
+  if (producto) {
+    const selector = document.getElementById('producto');
+    if ([...selector.options].some(opcion => opcion.value === producto)) selector.value = producto;
+  }
+  // Simula el envío sin almacenar ni transmitir los datos personales.
+  const formulario = document.getElementById('solicitud');
+  const mensaje = document.getElementById('mensaje');
+  formulario.addEventListener('submit', function(evento) {
+    evento.preventDefault();
+    mensaje.textContent = '¡Solicitud validada! Esta es una demostración; no se enviaron datos.';
+  });
+  // Limpia el mensaje de confirmación al borrar el formulario.
+  formulario.addEventListener('reset', function() { mensaje.textContent = ''; });
+</script>
+<footer class="pie">
+  <strong>Petora</strong> · Pequeños accesorios, grandes huellas.
+  <p>Desarrolladores: Luis Jorge Parente Viveros · Sharon Amayrani Mejia Aguirre · Luis Enrique Melgarejo Herrera  · Karevik David Vargas Izquierdo </p>
+  <small>Proyecto escolar de Diseño Gráfico.</small>
+</footer>
+</body>
+</html>

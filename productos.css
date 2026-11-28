@@ -1,0 +1,22 @@
+/* Tabla sin bordes y filas con separación visual. */
+.tabla-contenedor { overflow-x:auto; }
+.catalogo { width:100%; border-collapse:separate; border-spacing:0 9px; border:0; text-align:left; }
+.catalogo th { padding:10px 18px; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:var(--verde); }
+.catalogo td { border:0; background:white; padding:17px 18px; vertical-align:middle; transition:background .2s; }
+.catalogo td:first-child { width:28%; border-radius:15px 0 0 15px; }
+.catalogo td:last-child { width:20%; border-radius:0 15px 15px 0; }
+/* Hover: se ilumina la fila que señala el cursor. */
+.catalogo tbody tr:hover td, .catalogo tbody tr:focus-within td { background:#e2f0e7; }
+.catalogo h2 { font-size:21px; margin:0 0 7px; }
+.catalogo p { margin:0; color:#50645d; }
+/* Sustitución de la imagen usando dos archivos superpuestos y opacidad. */
+.foto { position:relative; width:100%; max-width:240px; aspect-ratio:16/11; border-radius:12px; overflow:hidden; }
+.foto img { display:block; width:100%; height:100%; object-fit:contain; }
+.foto .sustituta { position:absolute; inset:0; opacity:0; transition:opacity .22s; }
+.foto:hover .sustituta, .foto:focus .sustituta { opacity:1; }
+.precio { display:block; font-size:20px; white-space:nowrap; color:var(--verde); }
+.pedir { display:inline-block; margin-top:10px; padding:7px 15px; background:var(--verde); color:white; font-size:14px; font-weight:bold; text-decoration:none; border-radius:7px; }
+.pedir:hover { background:var(--oscuro); }
+.nota { font-size:13px; color:#50645d; }
+/* En pantallas pequeñas se conserva la tabla y se permite desplazarla. */
+@media(max-width:650px) { .catalogo { min-width:550px; } .catalogo td { padding:12px; } .catalogo h2 { font-size:17px; } .catalogo p { font-size:14px; } }
